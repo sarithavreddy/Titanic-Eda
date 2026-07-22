@@ -1,0 +1,12 @@
+Titanic Dataset — EDA Summary Report
+========================================
+Dataset Shape       : (891, 14)
+Overall Survival    : 38.38%
+Female Survival     : 74.20%
+Male Survival       : 18.89%
+1st Class Survival  : 62.96%
+3rd Class Survival  : 24.24%
+Children Survival   : 57.35%
+Fare-Survival Corr  : 0.2573
+Zero Fare Passengers: 15
+Duplicate Rows      : 0
